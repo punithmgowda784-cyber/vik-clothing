@@ -1,0 +1,6 @@
+{
+  "name": "VIK CLOTHING",
+  "description": "Premium Indian streetwear brand by Vedanth & Ruthvik. Oversized tees, heavyweight hoodies, and urban essentials. Define Your Legacy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
